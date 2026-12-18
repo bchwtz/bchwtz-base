@@ -60,6 +60,26 @@ Jeder einzureichende Datensatz besteht mindestens aus den folgenden **drei** Bes
 
 Um alle Rechnungen und Interpretationen nachvollziehen zu können, muss jeder Datensatz dem Dozenten vollständig zugänglich gemacht werden. Sollten Sie einen Datensatz verwenden wollen, der nicht oder nur eingeschränkt  mit dem Dozenten geteilt werden kann, eigenet dieser sich nicht für Bearbeitung einer Abgabeaufgabe. Natürlich können Sie jeden verwendeten Datensatz anonymisieren, sofern die Interpretierbarkeit der Ergebnisse dadurch nicht eingeschränkt oder unterbunden wird. 
 
+
+## Reflexionsbericht
+
+Reflexionsberichte sind wissenschaftliche Dokumente, in denen das eigene Handeln in einem Projekt nachträglich analysiert, an einem benannten Bezugsrahmen bewertet und in Konsequenzen für künftiges Handeln überführt wird. Gegenstand ist nicht das Projektergebnis, sondern der Weg dorthin. Fokus der Bewertung ist die Qualität der Analyse.
+
+- Schlüsselsituationen: Der Bericht behandelt wenige konkrete Situationen (z.B. eine Entscheidung, ein Problem oder einen Wendepunkt) und nicht den Gesamtverlauf des Projektes.
+- Vierschritt: Jede Situation wird beschrieben, analysiert, bewertet und in einen Handlungsplan überführt. Die Beschreibung ist knapp zu halten, der Schwerpunkt liegt auf Analyse und Bewertung.
+- Bezugsrahmen: Das eigene Handeln wird an einem in der Veranstaltung benannten Bezugsrahmen (z.B. einem Kompetenzmodell) gemessen, der wie jede andere Quelle zu zitieren ist. Maßstab ist beobachtbares Verhalten, nicht die Selbsteinschätzung von Eigenschaften.
+- Ich-Form: Die Verwendung der ersten Person ist ausdrücklich zulässig. Alle Aussagen müssen dennoch für Dritte nachvollziehbar und begründet sein.
+
+Reflexionsberichte werden unabhängig vom Bearbeitungsmodus des zugrunde liegenden Projektes immer in Einzelarbeit verfasst (Modus: Individuell). Bezieht sich der Bericht auf ein Gruppenprojekt, ist der **eigene Beitrag** herauszustellen und zu reflektieren. Grundlage ist das Statement of Contribution, das im Anhang durch Belege (z.B. Protokolle, Aufgabenlisten, Versionsstände) zu ergänzen ist. Aussagen über andere Gruppenmitglieder sind sachlich und und spzeifiziert zu formulieren. Relevante grundlegende Kompetenzen für die Arbeit in Teams sind im Abschnitt Teamwork aufgeführt, erläutert und können als theoretischer Bezugsrahmen für den Reflexionsbericht herangezogen werdne.
+
+Die Bewertungsgrundlage für die Abgabe ist ein PDF Dokument im Umfang von [3 bis 5 Seiten] zuzüglich Anhang. Das PDF Dokument muss eine unterschriebene ehrenwörtliche Erklärung enthalten. Abgaben ohne ehrenwörtliche Erklärung werden nicht bewertet.
+
+Ein beispielhafter Evaluationsbogen für Reflexionsberichte ist hier zu finden:
+
+- [Beispiel Evaluationsbogen](./data/bchwtz-reflexionevaluation.pdf)
+- [Word Evaluationsbogen](./data/bchwtz-reflexionevaluation.docx)
+
+
 ## Implementierung
 
 Nachvollziehbar und dokumentiert.
