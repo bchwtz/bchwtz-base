@@ -29,45 +29,45 @@ In der hochschulischen Lehre zur Teamarbeit steht häufig das Arbeitsergebnis im
 
 ## Detailbetrachtung
 
-### Anpassungsfähigkeit (*Adaptability*)
+### Anpassungsfähigkeit (*Adaptability*) {-}
 
 Anpassungsfähigkeit bezeichnet den konstruktiven Umgang mit Veränderungen im Projektverlauf, etwa bei präzisierten Anforderungen, lückenhaften Daten oder neuen Werkzeugen. Pulakos et al. (2000) unterscheiden mehrere Dimensionen adaptiver Leistung, darunter den Umgang mit unsicheren Situationen, das Erlernen neuer Aufgaben und Technologien sowie die interpersonale Anpassung. Griffin et al. (2007) fassen Anpassungsfähigkeit als Reaktion auf Veränderungen im Arbeitssystem und grenzen sie von Proaktivität als selbstinitiierter Veränderung ab.
 
-### Auftraggeberorientierung (*Client Focus*)
+### Auftraggeberorientierung (*Client Focus*) {-}
 
 Auftraggeberorientierung bezeichnet die Ausrichtung der Arbeit an den Bedürfnissen derjenigen, für die Ergebnisse erstellt werden: Auftraggeber, Betreuende oder spätere Nutzer. Das Konstrukt stammt aus der Vertriebsforschung, in der die Kundenorientierung von Verkaufspersonal operationalisiert wurde (Saxe & Weitz, 1982). Für Studienprojekte mit externen Auftraggebern berichten Childers et al. (2020) Zusammenhänge mit dem Vertrauen der Studierenden in ihre Problemlöse- und Teamfähigkeiten.
 
-### Kommunikation (*Communication*)
+### Kommunikation (*Communication*) {-}
 
 Kommunikationskompetenz lässt sich als Zusammenspiel von Wissen, Fertigkeit und dem beim Gegenüber entstehenden Eindruck verstehen, der sich an Angemessenheit und Wirksamkeit bemisst (Spitzberg, 1983). Daraus folgt das Kriterium der Adressatengerechtigkeit. Für die Teamleistung ist nach den metaanalytischen Befunden von Marlow et al. (2018) die Qualität der Kommunikation bedeutsamer als ihre Häufigkeit.
 
-### Kreatives Problemlösen (*Creative Problem Solving*)
+### Kreatives Problemlösen (*Creative Problem Solving*) {-}
 
 Kreatives Problemlösen umfasst die strukturierte Analyse eines Problems, die Entwicklung alternativer Lösungswege und deren begründete Bewertung. Pulakos et al. (2000) führen kreatives Problemlösen als eine Dimension adaptiver Leistung. In Bartrams (2005) validiertem Kompetenzraster („Great Eight“) entspricht die Kompetenz einer Verbindung aus Analysieren und Interpretieren einerseits sowie Gestalten und Konzipieren andererseits. Arbeitgeber schätzen Kreativität und Innovation höher ein als Studierende (Succi & Canovi, 2020).
 
-### Leistungs- und Umsetzungswille (*Drive to Achieve*)
+### Leistungs- und Umsetzungswille (*Drive to Achieve*) {-}
 
 Leistungs- und Umsetzungswille bezeichnet die ausdauernde und disziplinierte Verfolgung anspruchsvoller Ziele bis zum Ergebnis. Für die Erfassung im Projekt ist beobachtbares Verhalten aussagekräftiger als eine zugeschriebene Grundhaltung. Die Metaanalyse von Credé et al. (2017) zeigt, dass das populäre Konstrukt „Grit“ weitgehend mit Gewissenhaftigkeit überlappt und nur moderat mit Leistung zusammenhängt. Verhaltensbezogen erfassen lässt sich die Kompetenz etwa über die Dimensionen „Contributing to the Team's Work“ und „Expecting Quality“ (Ohland et al., 2012).
 
-### Proaktivität (*Proactivity*)
+### Proaktivität (*Proactivity*) {-}
 
 Proaktivität bezeichnet selbstinitiiertes und vorausschauendes Handeln: Chancen und Probleme werden frühzeitig erkannt und angegangen, ohne dass dazu aufgefordert wird. Griffin et al. (2007) definieren Proaktivität als selbstinitiierte Veränderung und trennen sie empirisch von Anpassungsfähigkeit. Morrison und Phelps (1999) beschreiben mit „Taking Charge“ freiwillige, über die eigene Rolle hinausgehende Anstrengungen, Veränderungen herbeizuführen. Ein empfundenes Verantwortungsgefühl sagt solches Verhalten vorher (Morrison & Phelps, 1999; Fuller et al., 2006).
 
-### Verantwortung übernehmen (*Taking Ownership*)
+### Verantwortung übernehmen (*Taking Ownership*) {-}
 
 Verantwortung übernehmen bezeichnet das Einstehen für eigene Zusagen, Ergebnisse und Fehler. In der Forschung zur psychologischen Eigentümerschaft bildet Verantwortlichkeit (*Accountability*) eine Dimension der förderlichen Form. Davon unterschieden wird eine territoriale Form, die das Teilen von Wissen im Team hemmen kann (Avey et al., 2009). Ein Verantwortungsgefühl gilt zudem als Grundlage proaktiven Verhaltens (Fuller et al., 2006). Die Abgrenzung zur Proaktivität verläuft entlang des Bezugsbereichs: Verantwortung übernehmen betrifft den eigenen Aufgabenbereich, Proaktivität reicht über diesen hinaus.
 
-### Engagement für das Projekt (*Passion for the Project*)
+### Engagement für das Projekt (*Passion for the Project*) {-}
 
 Engagement bezeichnet die Identifikation mit Ziel und Erfolg des Projekts. In der Forschung wird es über die Facetten Vitalität, Hingabe und Absorption beschrieben und wurde auch für Studierende untersucht (Schaufeli et al., 2002). Engagement ist dabei als Zustand zu verstehen, der stark von den Bedingungen des Projekts abhängt. Ein Nachlassen des Engagements ist daher auch ein Hinweis auf die Arbeitsbedingungen im Team.
 
-### Teamarbeit (*Teamwork and Collaboration*)
+### Teamarbeit (*Teamwork and Collaboration*) {-}
 
 Teamarbeit bezeichnet das gemeinsame Erzielen von Ergebnissen, die einzelne Mitglieder allein nicht erreichen würden. Sie umfasst das Teilen von Wissen, die gegenseitige Unterstützung und das Mittragen gemeinsamer Entscheidungen. Ohland et al. (2012) erfassen den individuellen Beitrag zur Teamarbeit in fünf Dimensionen: Beitrag zur gemeinsamen Arbeit, Interaktion mit den Teammitgliedern, das Team auf Kurs halten, Qualität einfordern sowie relevantes Wissen und relevante Fähigkeiten einbringen. Riebe et al. (2016) zeigen, dass die hochschulische Lehre zur Teamarbeit den Teamprozess häufig zu wenig berücksichtigt.
 
-### Verlässlichkeit und Integrität (*Trustworthiness*)
+### Verlässlichkeit und Integrität (*Trustworthiness*) {-}
 
-Verlässlichkeit und Integrität bezeichnen ehrliches, faires und verlässliches Handeln, etwa das Einhalten von Absprachen, das korrekte Ausweisen eigener und fremder Beiträge sowie den vertraulichen Umgang mit Informationen. Dieses Verhalten bildet eine Grundlage für Vertrauen im Team. Vertrauen hängt metaanalytisch positiv mit der Teamleistung zusammen (ρ = .30), insbesondere bei hoher Aufgabeninterdependenz (De Jong et al., 2016).
+Verlässlichkeit und Integrität bezeichnen ehrliches, faires und verlässliches Handeln, etwa das Einhalten von Absprachen, das korrekte Ausweisen eigener und fremder Beiträge sowie den vertraulichen Umgang mit Informationen. Dieses Verhalten bildet eine Grundlage für Vertrauen im Team. Vertrauen hängt positiv mit der Teamleistung zusammen, insbesondere bei hoher Aufgabeninterdependenz (De Jong et al., 2016).
 
 ## Literatur
 
